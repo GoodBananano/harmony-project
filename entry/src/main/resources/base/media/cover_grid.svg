@@ -1,0 +1,19 @@
+<svg width="360" height="260" viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="260" fill="#F5F5F2"/>
+  <path d="M42 38H318V222H42V38Z" fill="#111111"/>
+  <path d="M76 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M110 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M144 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M178 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M212 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M246 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M280 38V222" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M42 72H318" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M42 106H318" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M42 140H318" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M42 174H318" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M42 208H318" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <path d="M70 184C108 130 140 166 178 112C214 61 244 117 294 75" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="178" cy="112" r="9" fill="#FFFFFF"/>
+  <circle cx="294" cy="75" r="9" fill="#FFFFFF"/>
+</svg>

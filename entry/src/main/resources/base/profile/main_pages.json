@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/login_register_page",
+    "pages/home_page",
+    "pages/person_edit_page",
+    "pages/person_page",
+    "pages/ai_analysis_page",
+    "pages/social_follow_page",
+    "pages/guide_edit_page",
+    "pages/search_page"
+  ]
+}

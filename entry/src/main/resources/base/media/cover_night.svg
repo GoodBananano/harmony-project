@@ -1,0 +1,17 @@
+<svg width="360" height="260" viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="260" fill="#0A0A0A"/>
+  <path d="M30 202H330" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M48 202V98H82V202" fill="#1F1F1F"/>
+  <path d="M101 202V60H150V202" fill="#F4F4F1"/>
+  <path d="M169 202V116H209V202" fill="#2A2A2A"/>
+  <path d="M231 202V80H305V202" fill="#181818"/>
+  <rect x="114" y="82" width="22" height="5" rx="2.5" fill="#111111" fill-opacity="0.72"/>
+  <rect x="114" y="104" width="22" height="5" rx="2.5" fill="#111111" fill-opacity="0.72"/>
+  <rect x="114" y="126" width="22" height="5" rx="2.5" fill="#111111" fill-opacity="0.72"/>
+  <rect x="250" y="104" width="34" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.36"/>
+  <rect x="250" y="126" width="34" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.36"/>
+  <circle cx="62" cy="50" r="2" fill="#FFFFFF" fill-opacity="0.8"/>
+  <circle cx="183" cy="40" r="2" fill="#FFFFFF" fill-opacity="0.55"/>
+  <circle cx="300" cy="48" r="2" fill="#FFFFFF" fill-opacity="0.7"/>
+  <rect x="38" y="32" width="82" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
